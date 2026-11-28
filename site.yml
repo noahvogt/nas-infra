@@ -5,5 +5,6 @@
   become: true
   roles:
     - omv_settings
+    - packages
     - restic_backup
     - raid_check

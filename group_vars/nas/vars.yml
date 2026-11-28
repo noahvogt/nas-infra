@@ -2,6 +2,10 @@
 # RAID md0, mounted by OMV
 data_root: /srv/dev-disk-by-uuid-81c3620a-a6ea-4c09-9890-b14ebe7feac8
 
+# Extra Debian packages (role packages)
+extra_packages:
+  - rclone
+
 # Stage 1: restic repo on the NAS
 restic_repo: "{{ data_root }}/ResticRepo"
 

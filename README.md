@@ -10,6 +10,7 @@ Ansible for a NAS (Raspberry Pi 5, OpenMediaVault 8). OMV stays in charge of the
 | `group_vars/nas/vars.yml` | Paths, retention, alert thresholds |
 | `group_vars/nas/vault.yml` | restic password, site-specific backup paths; ansible-vault encrypted |
 | `roles/omv_settings/` | OMV/apt settings for the Raspberry Pi (below) |
+| `roles/packages/` | Extra Debian packages (`extra_packages` in `vars.yml`) |
 | `roles/restic_backup/` | Backup in two stages (below) |
 | `roles/raid_check/` | Fixed times for the monthly RAID check (below) |
 

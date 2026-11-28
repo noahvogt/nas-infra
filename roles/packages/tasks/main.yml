@@ -1,0 +1,6 @@
+---
+- name: Install extra packages
+  ansible.builtin.apt:
+    name: "{{ extra_packages }}"
+    update_cache: true
+    cache_valid_time: 3600
